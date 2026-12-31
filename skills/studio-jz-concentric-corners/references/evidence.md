@@ -1,8 +1,8 @@
 # Evidence · JZ-009 Concentric corners
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | With the same radius inside and out, the gap at the corner diagonal is √2 times the padding (11.3 pt for 8 pt padding), about 41% wider than along the sides, whatever the radius. | Circle geometry; two equal arcs whose centers are offset by the padding on both axes | yes | Derivation, not a source. √2 × 8 = 11.31, and √2 − 1 = 41.4%. |
 | With inner radius = outer radius − padding, both arcs share one center and the gap equals the padding all the way around (24 pt − 8 pt = 16 pt); when the padding is at least the radius, the inner radius is 0. | Circle geometry; a circle inset around the same center keeps its center and loses the inset from its radius | yes | Derivation, not a source. |

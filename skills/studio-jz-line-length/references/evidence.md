@@ -1,8 +1,8 @@
 # Evidence · JZ-003 Line length
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | 100 characters per line was read faster than 25 characters per line on screen. | Dyson & Kipping (1998), experiment 1; Dyson & Haselgrove (2001), section 4.2.1 | yes | In 1998 only 100 against 25 differed reliably, and in experiment 2 only when scrolling. In 2001 it held at the fast reading speed. |
 | 55 characters per line was understood better than 100. | Dyson & Haselgrove (2001), section 4.1.1 | yes | Checked in the full text. The only reliable difference between line lengths (p < 0.05), at both reading speeds. The 1998 study found no difference in comprehension. |

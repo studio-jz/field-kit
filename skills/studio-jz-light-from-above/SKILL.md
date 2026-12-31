@@ -5,7 +5,7 @@ license: CC-BY-4.0
 metadata:
   author: Joost van der Zwan, Studio JZ
   source: https://softwarebehavior.com/notes/jz-010
-  version: 1.1.1
+  version: 1.1.2
   status: released
 ---
 

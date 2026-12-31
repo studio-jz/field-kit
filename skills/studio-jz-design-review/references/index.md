@@ -26,4 +26,4 @@
 | Behavior Spec | For AI behavior, check that the spec separates exact rules from interpretive help and covers recovery and backoff. |
 | Operational Taste Test | For each automated step, ask whether it deserves automation, friction, visibility or restraint. |
 
-Notes in review are added here when every figure is checked in the full paper.
+Notes in review are added here when every claim is checked.

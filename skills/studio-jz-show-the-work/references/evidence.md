@@ -1,8 +1,8 @@
 # Evidence · JZ-005 Show the work
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | Across five experiments, people often preferred a site that showed its work over an instant one with identical results. | Buell & Norton (2011), studies 1–5 | yes |  |
 | Operational transparency raised perceived value through reciprocity. | Buell & Norton (2011) | yes |  |

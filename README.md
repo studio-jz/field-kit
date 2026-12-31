@@ -19,13 +19,13 @@ By Joost van der Zwan · Studio JZ · CC BY 4.0
 | `studio-jz-head-start` | [JZ-007 Two free stamps](https://softwarebehavior.com/notes/jz-007) | onboarding flows, setup checklists, progress bars, profile completion, loyalty programs and any multi-step goal a user has to finish | 1.0.1 | released |
 | `studio-jz-apple-corners` | [JZ-008 Apple corners](https://softwarebehavior.com/notes/jz-008) | buttons, cards, app icons, sheets, avatars and any rounded shape in an interface | 1.0.2 | released |
 | `studio-jz-concentric-corners` | [JZ-009 Concentric corners](https://softwarebehavior.com/notes/jz-009) | nested cards, tiles and buttons inside cards, sheets with inner panels and any rounded shape inside another | 1.0.2 | released |
-| `studio-jz-light-from-above` | [JZ-010 Light from above](https://softwarebehavior.com/notes/jz-010) | raised and pressed states, buttons, toggles, shadows, inset fields and any shading that shows depth | 1.1.1 | released |
+| `studio-jz-light-from-above` | [JZ-010 Light from above](https://softwarebehavior.com/notes/jz-010) | raised and pressed states, buttons, toggles, shadows, inset fields and any shading that shows depth | 1.1.2 | released |
 | `studio-jz-every-button-is-shouting` | [JZ-011 Every button is shouting](https://softwarebehavior.com/notes/jz-011) | button rows, cards, AI summaries, dialogs and any screen where actions, colors or boxes compete | 1.0.1 | in-review |
 | `studio-jz-dark-mode-weight` | [JZ-012 Dark mode looks bolder](https://softwarebehavior.com/notes/jz-012) | text and icons in dark mode, dark themes, and type systems with both modes | 1.0.0 | in-review |
 | `studio-jz-design-review` | All notes | Reviewing a screen, flow, prototype or screenshot | 1.0.0 | released |
 <!-- skills:end -->
 
-Skills marked *in review* are in this repository to read, but not in the downloads yet: they ship when every figure has been checked in the full paper.
+Skills marked *in review* are in this repository to read, but not in the downloads yet: they ship when every claim has been verified.
 
 ## Install
 
@@ -59,7 +59,7 @@ The design review skill (`studio-jz-design-review`) adds `references/index.md` (
 
 - `skills/` holds one folder per skill. Every file is generated from the Field Note on softwarebehavior.com, so a correction changes the note, not the skill.
 - `evals/` holds one test task per skill: run it with and without the skill in two tools before every release.
-- A skill is released only when every claim in its evidence list is verified in the full paper.
+- A skill is released only when every claim in its evidence list is verified against the source named beside it.
 - `LICENSE` is the CC BY 4.0 license with the credit line. `CHANGELOG.md` lists every release, newest first.
 
 ## Corrections

@@ -1,8 +1,8 @@
 # Evidence · JZ-002 First impressions
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | Visual appeal judged after 50 ms correlated strongly with judgments after 500 ms (r = 0.95). | Lindgaard et al. (2006), study 3 | yes |  |
 | Pages kept their score when people rated them a second time. | Lindgaard et al. (2006), studies 1 and 2 | yes |  |

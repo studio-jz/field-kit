@@ -1,8 +1,8 @@
 # Evidence · JZ-012 Dark mode looks bolder
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | A light patch on a dark ground looks larger than the same dark patch on a light ground; Galileo described it and Helmholtz named it the irradiation illusion. | Kremkow et al. (2014), introduction, citing Galilei (1632) and von Helmholtz (1867) | **no** | Grade: tested in earlier work that Kremkow et al. cite, not in this paper. The history is cited through Kremkow et al., not checked in the original books. |
 | The illusion is traced to nerve cells early in the visual system, whose responses to light saturate while responses to dark stay roughly linear; the paper separates this neuronal blur from optical blur in the eye. | Kremkow et al. (2014), abstract, results and Figure 6; recordings in cats, awake monkeys and people | **no** | Grade: tested. |

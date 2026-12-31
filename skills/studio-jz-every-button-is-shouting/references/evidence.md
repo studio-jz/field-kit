@@ -1,8 +1,8 @@
 # Evidence · JZ-011 Every button is shouting
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | A target with a color of its own is found at a glance, however many other items there are. | Treisman & Gelade (1980), Cognitive Psychology 12(1), feature search experiments | **no** | Confirm the color-search result in the full paper, and whether the other items were neutral or colored. |
 | Search gets harder as the target looks more like the other items and as those items look less like each other. | Duncan & Humphreys (1989), Psychological Review 96(3), abstract | **no** |  |

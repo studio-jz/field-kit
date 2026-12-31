@@ -1,8 +1,8 @@
 # Evidence · JZ-008 Apple corners
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | People liked curved objects more than sharp-angled versions after an 84 ms glance (67.2% against 50.6% liked). | Bar & Neta (2006), Psychological Science 17(8), results; author PDF | yes |  |
 | Curved meaningless patterns were also liked more than sharp ones (37.9% against 24.8%). | Bar & Neta (2006), results | yes |  |
