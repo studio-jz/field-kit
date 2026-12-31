@@ -5,8 +5,8 @@ license: CC-BY-4.0
 metadata:
   author: Joost van der Zwan, Studio JZ
   source: https://softwarebehavior.com/notes/jz-007
-  version: 1.0.0
-  status: in-review
+  version: 1.0.1
+  status: released
 ---
 
 # Two free stamps · Software Behavior Field Note JZ-007
@@ -27,7 +27,6 @@ At a car wash, some customers got a loyalty card that needed 8 stamps; others go
 ## Limits
 - One field study, at one car wash, with one kind of card.
 - The head start was two free stamps. In a product, count steps people really took.
-- Status: the completion figures are being checked in the full paper; this skill ships when they are confirmed.
 - Treat this as one input next to the person's own context and data, not as a rule that overrides them.
 
 ## Example

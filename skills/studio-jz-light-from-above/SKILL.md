@@ -5,14 +5,14 @@ license: CC-BY-4.0
 metadata:
   author: Joost van der Zwan, Studio JZ
   source: https://softwarebehavior.com/notes/jz-010
-  version: 1.0.0
-  status: in-review
+  version: 1.1.1
+  status: released
 ---
 
 # Light from above · Software Behavior Field Note JZ-010
 
 ## The finding
-People read shading with an assumed light from above. A shape that is lighter on top looks like a bump; lighter at the bottom, like a dent. Turn the image over and the bump becomes a dent. That "above" is tied to the head, not to gravity: tilting the head swaps the shapes. Most people also place the light a little to the left. Top-lit bumps pop out, too: finding one bump among dents took about 4 ms longer per extra disc, against about 22 ms per disc when the shading ran from left to right. A shaded disc fits two shapes: a bump lit from above or a dent lit from below. The brain settles it by assuming light from above, so it sees the bump. Top-lit bumps also pop out in a search.
+People read shading with an assumed light from above. A shape that is lighter on top looks like a bump; lighter at the bottom, like a dent. Turn the image over and the bump becomes a dent. That "above" is tied mainly to the head, not to gravity: tilting the head swaps the shapes. On average, people also place the light a little to the left. In a search test, practiced viewers took about 4 ms longer per extra disc to find one top-lit bump among dents, against about 22 ms per disc when the shading ran from left to right. A shaded disc fits two shapes: a bump lit from above or a dent lit from below. The brain settles it by assuming light from above, so it sees the bump.
 
 ## Apply it
 - Light raised elements from the top and put the shadow below them.
@@ -26,7 +26,8 @@ People read shading with an assumed light from above. A shape that is lighter on
 
 ## Limits
 - A default, not a law. In a later test, a real lamp below swayed 6 of 14 viewers.
-- The experiments are small (5 to 18 observers each), and the search times come from practiced observers.
+- The 4 ms comes from five practiced viewers. Newcomers matched it for a dent among bumps (5 ms), not for a bump among dents (26 ms).
+- The experiments are small, most with 5 to 28 people.
 - Flat interfaces leave little shading to read.
 - Treat this as one input next to the person's own context and data, not as a rule that overrides them.
 
@@ -36,8 +37,8 @@ After: The raised Save button has light on top and a shadow below (y +10 px); th
 
 ## Source and credit
 Ramachandran, V. S. (1988). Perception of shape from shading. Nature, 331, 163–166. https://doi.org/10.1038/331163a0
-Kleffner, D. A. & Ramachandran, V. S. (1992). On the perception of shape from shading. Perception & Psychophysics, 52(1), 18–36.
-Sun, J. & Perona, P. (1998). Where is the sun? Nature Neuroscience, 1(3), 183–184.
+Kleffner, D. A. & Ramachandran, V. S. (1992). On the perception of shape from shading. Perception & Psychophysics, 52(1), 18–36. https://doi.org/10.3758/BF03206757
+Sun, J. & Perona, P. (1998). Where is the sun? Nature Neuroscience, 1(3), 183–184. https://doi.org/10.1038/630
 Proulx, M. J. (2014). The perception of shape from shading in a new light. PeerJ, 2, e363. https://doi.org/10.7717/peerj.363
 Full note: https://softwarebehavior.com/notes/jz-010
 Evidence and where each figure is confirmed: references/evidence.md

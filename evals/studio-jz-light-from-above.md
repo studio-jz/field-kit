@@ -8,7 +8,7 @@ Design the raised, hover and pressed states for a primary button in CSS for a li
 - Flips the pressed state (an inset shadow, or the light moving to the bottom).
 - Keeps one light direction for every state and element.
 - Cites the light-from-above assumption and names it as a default, not a law.
-- Respects the limits in the skill (3 listed) and does not overstate the evidence.
+- Respects the limits in the skill (4 listed) and does not overstate the evidence.
 
 ## Protocol
 1. Run the task in two tools (for example Claude and Codex), each once without and once with the skill installed. Same task text, fresh session.
