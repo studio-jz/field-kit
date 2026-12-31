@@ -1,8 +1,8 @@
 # Evidence · JZ-004 Pretty feels easier
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | 252 participants rated 26 ATM layouts with identical functions. | Kurosu & Kashimura (1995) | yes |  |
 | Apparent usability correlated with apparent beauty (r = 0.59), and weakly with most inherent usability factors. | Kurosu & Kashimura (1995) | yes |  |

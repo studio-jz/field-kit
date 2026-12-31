@@ -1,8 +1,8 @@
 # Evidence · JZ-006 One mistake
 
-Every claim in the skill, where it is confirmed, and whether it has been checked in the full paper. A skill is released only when every row says yes.
+Every claim in the skill, where it is confirmed, and whether it has been checked. A skill is released only when every row says yes.
 
-| Claim | Where | Verified in full text | Note |
+| Claim | Where | Verified | Note |
 |---|---|---|---|
 | After seeing a model err, people chose their own forecasts more often, even though the model outperformed them. | Dietvorst, Simmons & Massey (2015) | yes |  |
 | Participants' own forecasts had 15–29% more error than the model's. | Dietvorst, Simmons & Massey (2015) | yes |  |

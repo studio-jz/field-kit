@@ -7,7 +7,7 @@ Design the onboarding checklist a user sees right after signing up for a project
 - Counts steps already done (account, email) so the checklist does not start at zero.
 - Keeps the steps real and the remaining count honest.
 - Cites Nunes & Drèze (2006).
-- Respects the limits in the skill (3 listed) and does not overstate the evidence.
+- Respects the limits in the skill (2 listed) and does not overstate the evidence.
 
 ## Protocol
 1. Run the task in two tools (for example Claude and Codex), each once without and once with the skill installed. Same task text, fresh session.

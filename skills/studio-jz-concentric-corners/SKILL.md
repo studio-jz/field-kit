@@ -5,8 +5,8 @@ license: CC-BY-4.0
 metadata:
   author: Joost van der Zwan, Studio JZ
   source: https://softwarebehavior.com/notes/jz-009
-  version: 1.0.0
-  status: in-review
+  version: 1.0.2
+  status: released
 ---
 
 # Concentric corners · Software Behavior Field Note JZ-009
